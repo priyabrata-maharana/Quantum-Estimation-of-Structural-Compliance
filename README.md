@@ -1,6 +1,6 @@
 # Quantum estimation of structural compliance
 
-[Read the paper](Reducing_the_Polynomial_Degree_in_Quantum_Singular_Value_Transformation_for_Structural_Compliance_Estimation.pdf) · [Open the notebook](Quantum%20estimation%20of%20structural%20compliance/Q4_Versions.ipynb) · [View benchmark results](Quantum%20estimation%20of%20structural%20compliance/verified/results.csv) · [Solver documentation](Quantum%20estimation%20of%20structural%20compliance/README.md)
+[Read the paper](Quantum%20Estimation%20of%20Structural%20Compliance.pdf) · [Open the notebook](Quantum%20estimation%20of%20structural%20compliance/Q4_Versions.ipynb) · [View benchmark results](Quantum%20estimation%20of%20structural%20compliance/verified/results.csv) · [Solver documentation](Quantum%20estimation%20of%20structural%20compliance/README.md)
 
 The 16 × 4 cantilever in this study has 160 unknown displacement components. Under a unit downward force at the free corner, its compliance equals the downward displacement at that corner. We estimate this single response from the fraction of circuit measurements that satisfy a specified acceptance condition.
 
