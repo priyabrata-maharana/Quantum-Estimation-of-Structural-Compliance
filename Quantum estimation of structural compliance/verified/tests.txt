@@ -1,0 +1,20 @@
+test_cli (test_versions.Batches.test_cli) ... ok
+test_controls (test_versions.Batches.test_controls) ... ok
+test_cpp_all_versions (test_versions.Batches.test_cpp_all_versions) ... ok
+test_exports_and_repeats (test_versions.Batches.test_exports_and_repeats) ... ok
+test_local_aer (test_versions.Batches.test_local_aer) ... skipped 'Qiskit Aer unavailable'
+test_missing_method_does_not_switch (test_versions.Batches.test_missing_method_does_not_switch) ... ok
+test_all_matrix_factors_and_padded_readout (test_versions.FixedVersions.test_all_matrix_factors_and_padded_readout) ... ok
+test_archived_resources (test_versions.FixedVersions.test_archived_resources) ... ok
+test_fixed_v6_uses_only_v5_circuit (test_versions.FixedVersions.test_fixed_v6_uses_only_v5_circuit) ... ok
+test_impossible_cases_remain_visible (test_versions.FixedVersions.test_impossible_cases_remain_visible) ... ok
+test_no_other_version_dispatched (test_versions.FixedVersions.test_no_other_version_dispatched) ... ok
+test_noncompetitive_degree_kept (test_versions.FixedVersions.test_noncompetitive_degree_kept) ... ok
+test_physical_parameters (test_versions.FixedVersions.test_physical_parameters) ... ok
+test_policy_and_order_search (test_versions.FixedVersions.test_policy_and_order_search) ... ok
+test_sparse_spectrum (test_versions.FixedVersions.test_sparse_spectrum) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 35.620s
+
+OK (skipped=1)

@@ -1,0 +1,16 @@
+144 rows, 48 design files, 8 meshes, all source hashes and repeated numerical values checked.
+V1 505 289395 232827 absolute historical probability difference 0.0
+V2 505 96485 36382 absolute historical probability difference 2.393918396847994e-16
+V3 201 27771 12384 absolute historical probability difference 0.0
+V4 201 23125 9349 absolute historical probability difference 0.0
+V5 201 21718 9347 absolute historical probability difference 0.0
+V6 143 15454 6650 absolute historical probability difference 0.0
+Largest probability difference, all methods 7.001864366085186e-14
+Largest probability difference, C++ and NumPy 1.4606371667724716e-15
+Largest ideal error (%) 0.017386526171569994
+The standalone notebook executed 26 code cells in a clean directory.
+The second notebook run verified 18 requested rows on 4x16, 16x4 and 1x1.
+It used V5 and V6 with cpp, spectral and plan. The three infeasible V6
+rows on 1x1 stayed in the table. Five designs and ten figure files were exported.
+The supplied paper_table.tex compiled to four pages in a minimal article
+with the graphicx package. All 48 design outputs were retained.

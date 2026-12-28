@@ -1,0 +1,91 @@
+{
+  "settings": {
+    "meshes": [
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        16
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        1,
+        20
+      ]
+    ],
+    "versions": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "methods": [
+      "numpy",
+      "spectral",
+      "cpp"
+    ],
+    "young": 1.0,
+    "poisson": 0.3,
+    "thickness": 1.0,
+    "load": 1.0,
+    "eps": 0.0002,
+    "repeats": 1,
+    "shots": 100000,
+    "seed": 2026,
+    "audit_block": false,
+    "export_qasm": false,
+    "max_degree": 8191,
+    "max_qubits": 19,
+    "max_gates": 2000000
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "qiskit": null,
+    "qiskit-aer": null,
+    "matplotlib": "3.10.8"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "started_utc": "2026-12-17T10:08:20.412573+00:00",
+  "source_sha256": {
+    "__init__.py": "c047ce536769584b272186fe95b484d61b359030fa0dca4bedeab631e1e2f5b3",
+    "experiment.py": "3f0296f57cf792eabb71038448daea6111ea4f02a472b3ec2bd2d04b7e98c37e",
+    "inputs.py": "adc139dfe6804f3d9040a35c7583cb4fbd7d66b22dfa194c70cf3704c135c19b",
+    "main.py": "1844f8e120c51edc535146b1ea07bacef3bb81d04dea0d68cbf953f05e51cc88",
+    "methods.py": "09f1a8eb7e12e2daf4dff923fe80d0e39e0f075fce90eb7a6a9d7144bb15d9c7",
+    "q4_core.py": "af432f718a0869c9621759c2b0c4780cae113db9f1a0022c55de55249e7f3474",
+    "replay_qasm.cpp": "61822fb9fed9b7079f02bfcd61b021f1d70c71615fb647ddf0fa6daf1852b7be",
+    "structured.py": "6d94877a188cf6e7cf608dc1718ece9222676380488998bdd1561a5fba569c0e",
+    "v1.py": "16fd5568977b2e0d1deeae132520b37b8d57e7386aa10c71a2eb7854bf8a2249",
+    "v2.py": "0a24b7fbdd833de9e72c10d3408fb477323934c591879c099340672641151f9b",
+    "v3.py": "ed1d824ef01ebea55fba555f3ca1cd26411bc4770bb92f38d89db78d628eb4cc",
+    "v4.py": "0380c7f4b8596e33867d622b5c992536eb74ba259e8a46419add104810425b83",
+    "v5.py": "2f669d0515f33fe2eb1cdba5683ecebe32e9ac9c2c7fe30e3627ac8516e3e581",
+    "v6.py": "a80fbd0842c11c0d91e8e4a4d887d6013195a2fbb065903ecfedda77ac141d75"
+  }
+}
